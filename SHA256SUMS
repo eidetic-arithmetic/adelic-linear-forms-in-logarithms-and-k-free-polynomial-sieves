@@ -14,7 +14,7 @@ c5044ddc2a1b86fa0c42ddfcbfdb98a867c08cdd0c717a628df1fb5a873887d7  ./Lean/Audit.l
 6d703657bd194cde2a31a825e9f31b51e0325b449f0e5aa22f4caa742bc567b3  ./Lean/lake-manifest.json
 2b1d5cde28ac01b700da8b2f4a8fd06c69fc0c1ae06b467742dcbde54141916d  ./Lean/lakefile.toml
 582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  ./Lean/lean-toolchain
-d65e338c194740385ed7878e3fc5aa30d4aa7087db1338c402184bea3724648f  ./README.md
+ebd03c120ef1f0412d4287afc3bcc133e33849b30aa1139cc903e35463507eb7  ./README.md
 5cb0e403ed8c98466c788aa594747a87ac25c804f66b9b625f05444dc624f9d8  ./papers/adelic-linear-forms-in-logarithms-and-k-free-sieves/Adelic-Linear-Forms-in-Logarithms-and-k-Free-Polynomial-Sieves.pdf
 63480d7d7c325f84a50ab13025a5b4ee79c6eb22d2b2c19b89c76196ed81b8c4  ./papers/adelic-linear-forms-in-logarithms-and-k-free-sieves/Adelic-Linear-Forms-in-Logarithms-and-k-Free-Polynomial-Sieves.tex
 adcc76513c9d67227ca2fcad569511dc258073781bb4761a0581ec784249192a  ./papers/adelic-linear-forms-in-logarithms-and-k-free-sieves/PROOF-AUDIT.md
