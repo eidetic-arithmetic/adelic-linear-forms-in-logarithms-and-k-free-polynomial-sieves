@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite the paper."
+title: "Adelic Linear Forms in Logarithms, Logarithmic Matrix Pencils, and Arbitrary-Degree k-Free Polynomial Sieves"
+type: software
+authors:
+  - family-names: Gray
+    given-names: Jason
+version: "0.1"
+preferred-citation:
+  type: manuscript
+  title: "Adelic Linear Forms in Logarithms, Logarithmic Matrix Pencils, and Arbitrary-Degree k-Free Polynomial Sieves"
+  authors:
+    - family-names: Gray
+      given-names: Jason
+  year: 2026

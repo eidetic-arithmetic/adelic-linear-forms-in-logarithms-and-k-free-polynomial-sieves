@@ -1,0 +1,64 @@
+import AdelicLogarithmsAndKFreeSieves
+
+-- Sections 2 & 3: Mixed conjugate rank, truncation invariance, adelic parameters,
+-- all-primes p-adic convergence radii, and simplex-box lattice constants
+#print axioms AdelicLogarithmsAndKFreeSieves.irrationality_exponent_from_linear_form
+#print axioms AdelicLogarithmsAndKFreeSieves.irrationality_exponent_log_a_and_pi
+#print axioms AdelicLogarithmsAndKFreeSieves.irrationality_exponent_log2_div_log3
+#print axioms AdelicLogarithmsAndKFreeSieves.mixed_rank_exponent_table
+#print axioms AdelicLogarithmsAndKFreeSieves.conjugate_rank_lower_bound_ge_d
+#print axioms AdelicLogarithmsAndKFreeSieves.unitriangular_det_invariance
+#print axioms AdelicLogarithmsAndKFreeSieves.truncation_weight_inequality
+#print axioms AdelicLogarithmsAndKFreeSieves.adelic_parameter_chain
+#print axioms AdelicLogarithmsAndKFreeSieves.adelic_coordinate_decay
+#print axioms AdelicLogarithmsAndKFreeSieves.adelic_center_growth
+#print axioms AdelicLogarithmsAndKFreeSieves.analytic_contradiction_gap
+#print axioms AdelicLogarithmsAndKFreeSieves.padic_convergence_radii_all_primes
+#print axioms AdelicLogarithmsAndKFreeSieves.trinomial_choose_identity
+#print axioms AdelicLogarithmsAndKFreeSieves.choose_simplex_le_pow
+#print axioms AdelicLogarithmsAndKFreeSieves.simplex_box_lattice_constant
+
+-- Sections 4 & 5: Harder–Narasimhan flag degree, exact-sequence additivity,
+-- slope convexity, Mahler transference, rectangular blow-ups, and free period exclusion
+#print axioms AdelicLogarithmsAndKFreeSieves.flagDeg_eq_sum_by_parts
+#print axioms AdelicLogarithmsAndKFreeSieves.submodular_flag_inequality
+#print axioms AdelicLogarithmsAndKFreeSieves.flagDeg_anti_flag
+#print axioms AdelicLogarithmsAndKFreeSieves.finrank_quotient_inf_add
+#print axioms AdelicLogarithmsAndKFreeSieves.exact_sequence_degree_additive
+#print axioms AdelicLogarithmsAndKFreeSieves.greedy_matroid_slope_convexity
+#print axioms AdelicLogarithmsAndKFreeSieves.pencil_subrep_dual_iff
+#print axioms AdelicLogarithmsAndKFreeSieves.mahler_transference_dual_exponent
+#print axioms AdelicLogarithmsAndKFreeSieves.rectangular_blowup_return_count
+#print axioms AdelicLogarithmsAndKFreeSieves.galois_period_direction_exclusion
+
+-- Sections 6 & 7: Local evaluation depth (Lemma 7.1), Schwartz–Zippel box bound
+-- (Lemma 7.2), short-interval sieve exponents, contact height split, and multivariate error
+#print axioms AdelicLogarithmsAndKFreeSieves.le_gaussVal_iff
+#print axioms AdelicLogarithmsAndKFreeSieves.gauss_valuation_additive
+#print axioms AdelicLogarithmsAndKFreeSieves.gaussVal_C_mul
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_congr_mod
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_le_eval
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_mono
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_stabilizes_at_eval
+#print axioms AdelicLogarithmsAndKFreeSieves.localEvalDepth_le_eval
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_eq_eval_of_depth_le
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_strictMono_lt_depth
+#print axioms AdelicLogarithmsAndKFreeSieves.localEvalDepth_const_mul
+#print axioms AdelicLogarithmsAndKFreeSieves.localGaussVal_mul
+#print axioms AdelicLogarithmsAndKFreeSieves.localEvalDepth_mul
+#print axioms AdelicLogarithmsAndKFreeSieves.local_eval_depth_properties
+#print axioms AdelicLogarithmsAndKFreeSieves.schwartz_zippel_domain_bound
+#print axioms AdelicLogarithmsAndKFreeSieves.schwartz_zippel_box_bound
+#print axioms AdelicLogarithmsAndKFreeSieves.short_interval_sieve_exponents
+#print axioms AdelicLogarithmsAndKFreeSieves.contact_height_split
+#print axioms AdelicLogarithmsAndKFreeSieves.multivariate_sieve_error_exponent
+
+-- Headline Theorems A–D (Part I, depending ONLY on PartILogarithmModel; zero custom axioms)
+#print axioms AdelicLogarithmsAndKFreeSieves.theorem_A
+#print axioms AdelicLogarithmsAndKFreeSieves.theorem_B
+#print axioms AdelicLogarithmsAndKFreeSieves.theorem_C
+#print axioms AdelicLogarithmsAndKFreeSieves.theorem_D
+
+-- Headline Theorems E–F (Part II, depending ONLY on PartIIVojtaSieveModel; zero custom axioms)
+#print axioms AdelicLogarithmsAndKFreeSieves.theorem_E
+#print axioms AdelicLogarithmsAndKFreeSieves.theorem_F

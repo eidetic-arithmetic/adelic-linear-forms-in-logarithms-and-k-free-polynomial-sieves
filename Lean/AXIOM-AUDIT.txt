@@ -1,0 +1,80 @@
+'AdelicLogarithmsAndKFreeSieves.irrationality_exponent_from_linear_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.irrationality_exponent_log_a_and_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.irrationality_exponent_log2_div_log3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.mixed_rank_exponent_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.conjugate_rank_lower_bound_ge_d' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.unitriangular_det_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.truncation_weight_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.adelic_parameter_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.adelic_coordinate_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.adelic_center_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.analytic_contradiction_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.padic_convergence_radii_all_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.trinomial_choose_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.choose_simplex_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.simplex_box_lattice_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.flagDeg_eq_sum_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.submodular_flag_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.flagDeg_anti_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.finrank_quotient_inf_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.exact_sequence_degree_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.greedy_matroid_slope_convexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.pencil_subrep_dual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.mahler_transference_dual_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.rectangular_blowup_return_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.galois_period_direction_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.le_gaussVal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.gauss_valuation_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.gaussVal_C_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_congr_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_le_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_stabilizes_at_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localEvalDepth_le_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_eq_eval_of_depth_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_strictMono_lt_depth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localEvalDepth_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localGaussVal_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.localEvalDepth_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.local_eval_depth_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.schwartz_zippel_domain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.schwartz_zippel_box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.short_interval_sieve_exponents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.contact_height_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.multivariate_sieve_error_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.theorem_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.theorem_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.theorem_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicLogarithmsAndKFreeSieves.theorem_F' depends on axioms: [propext, Classical.choice, Quot.sound]
